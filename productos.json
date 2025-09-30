@@ -1,0 +1,30 @@
+[
+  { 
+    "id": 1, 
+    "nombre": "Sudadera", 
+    "precio": 25, 
+    "descripcion": "Sudadera con capucha y diseño alocado para invierno.", 
+    "imagen": "https://images-na.ssl-images-amazon.com/images/I/61YJkdIYYkL._AC_SL1001_.jpg" 
+  },
+  { 
+    "id": 2, 
+    "nombre": "Juguete", 
+    "precio": 18, 
+    "descripcion": "Juguete para Perros Pet Care Pelota de Colores.", 
+    "imagen": "https://wongfood.vtexassets.com/arquivos/ids/516957/PELOTA-DE-COLORES-PARA-MASCOTAS-1-254617944.jpg?v=637789953726470000" 
+  },
+  { 
+    "id": 3, 
+    "nombre": "Arnez", 
+    "precio": 25, 
+    "descripcion": "Ideal para perros pequeños que asisten a personas con necesidades especiales", 
+    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/19728192-1000-1000/image-1.jpg?v=638670753454730000" 
+  },
+  { 
+    "id": 4, 
+    "nombre": "Gorra", 
+    "precio": 15, 
+    "descripcion": "Gorra ajustable con diseño gracioso.", 
+    "imagen": "https://m.media-amazon.com/images/I/7140fTO6ICL._UF1000,1000_QL80_.jpg" 
+  }
+]
